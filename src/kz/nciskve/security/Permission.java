@@ -1,0 +1,22 @@
+package kz.nciskve.security;
+
+/**
+ * Гранулярные права доступа в системе НЦИС-КВЭ.
+ */
+public enum Permission {
+    MANAGE_PLATFORM_SETTINGS,
+    MANAGE_ALL_ACCOUNTS,
+    MANAGE_ORG_USERS,
+    MANAGE_ORG_SETTINGS,
+    REGISTER_PROJECT,
+    SUBMIT_MATERIALS,
+    ASSIGN_EXPERTS,
+    VIEW_ASSIGNED_MATERIALS,
+    CREATE_REMARK,
+    RESPOND_TO_REMARK,
+    REVIEW_REMARK_RESPONSE,
+    SIGN_CONCLUSION,
+    VIEW_AUDIT_LOGS,
+    VIEW_AGGREGATED_ANALYTICS,
+    SYNC_PORTAL
+}
